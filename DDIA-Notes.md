@@ -14,3 +14,7 @@ However, if your application does use many-to-many relationships, the document m
 It’s not possible to say in general which data model leads to simpler application code; it depends on the kinds of relationships that exist between data items. 
 
 For highly interconnected data, the document model is awkward, the relational model is acceptable, and graph models (see “Graph-Like Data Models”) are the most natural.
+
+Document databases are sometimes called schemaless, but that’s misleading, as the code that reads the data usually assumes some kind of structure—i.e., there is an implicit schema, but it is not enforced by the database [20]. 
+
+A more accurate term is schema-on-read (the structure of the data is implicit, and only interpreted when the data is read), in contrast with schema-on-write (the traditional approach of relational databases, where the schema is explicit and the database ensures all written data conforms to it) 
