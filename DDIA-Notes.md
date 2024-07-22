@@ -11,4 +11,6 @@ If the data in your application has a document-like structure (i.e., a tree of o
 
 However, if your application does use many-to-many relationships, the document model becomes less appealing.
 
-It’s not possible to say in general which data model leads to simpler application code; it depends on the kinds of relationships that exist between data items. For highly interconnected data, the document model is awkward, the relational model is acceptable, and graph models (see “Graph-Like Data Models”) are the most natural.
+It’s not possible to say in general which data model leads to simpler application code; it depends on the kinds of relationships that exist between data items. 
+
+For highly interconnected data, the document model is awkward, the relational model is acceptable, and graph models (see “Graph-Like Data Models”) are the most natural.
